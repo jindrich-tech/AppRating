@@ -2228,5 +2228,15 @@
     "userRatingCount": 2649,
     "googleRating": 3.7,
     "googleCount": 7380
+  },
+  {
+    "date": "2026-12-03",
+    "appId": 1621276337,
+    "appName": "My Vodafone+",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/36/18/4f36188c-42b7-6955-1f35-30adfae27aa8/AppIcon-Release-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+    "averageUserRating": 3.18373,
+    "userRatingCount": 2656,
+    "googleRating": 3.6,
+    "googleCount": 7400
   }
 ]
